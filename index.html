@@ -15,6 +15,174 @@
   <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
   <!-- Core theme CSS (includes Bootstrap)-->
   <link href="css/styles.css" rel="stylesheet" />
+  <style>
+    :root {
+      --portfolio-accent: #38bdf8;
+      --portfolio-accent-soft: rgba(56, 189, 248, 0.14);
+      --portfolio-dark: #0f172a;
+      --portfolio-panel: #172033;
+      --portfolio-text: #dbe7f5;
+      --portfolio-muted: #9baac0;
+    }
+
+    body {
+      background: var(--portfolio-dark);
+      color: var(--portfolio-text);
+      background-image:
+        radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.09), transparent 25rem),
+        radial-gradient(circle at 15% 80%, rgba(99, 102, 241, 0.07), transparent 28rem);
+    }
+
+    #sideNav {
+      background: rgba(15, 23, 42, 0.98) !important;
+      border-right: 1px solid rgba(148, 163, 184, 0.12);
+      box-shadow: 0 20px 40px rgba(2, 6, 23, 0.25);
+    }
+
+    #sideNav .navbar-nav .nav-link {
+      color: var(--portfolio-muted);
+      letter-spacing: 0.12em;
+      transition: color 180ms ease, transform 180ms ease;
+    }
+
+    #sideNav .navbar-nav .nav-link:hover,
+    #sideNav .navbar-nav .nav-link.active {
+      color: var(--portfolio-accent);
+      transform: translateX(4px);
+    }
+
+    .img-profile {
+      border: 5px solid rgba(56, 189, 248, 0.35) !important;
+      box-shadow: 0 18px 45px rgba(2, 6, 23, 0.55);
+    }
+
+    .resume-section {
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      background: transparent;
+    }
+
+    .resume-section-content {
+      max-width: 64rem;
+    }
+
+    h1,
+    h2,
+    h3 {
+      color: #f8fafc;
+    }
+
+    h2 {
+      display: inline-block;
+      padding-bottom: 0.55rem;
+      border-bottom: 3px solid var(--portfolio-accent);
+    }
+
+    .text-primary,
+    a {
+      color: var(--portfolio-accent) !important;
+    }
+
+    a {
+      text-decoration: none;
+      transition: color 180ms ease, opacity 180ms ease;
+    }
+
+    a:hover {
+      color: #7dd3fc !important;
+      opacity: 0.88;
+    }
+
+    .subheading {
+      color: var(--portfolio-accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .lead {
+      color: var(--portfolio-text);
+      line-height: 1.85;
+    }
+
+    #experience .d-flex,
+    #education .d-flex {
+      padding: 1.25rem 1.5rem;
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(23, 32, 51, 0.95), rgba(15, 23, 42, 0.72));
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.16);
+    }
+
+    #experience ul,
+    #skills ul,
+    #Interests ul,
+    #Volunteer ul,
+    #certifications ul {
+      padding-left: 1.25rem;
+    }
+
+    #experience li,
+    #skills li,
+    #Interests li,
+    #Volunteer li,
+    #certifications li {
+      margin-bottom: 0.65rem;
+      line-height: 1.55;
+    }
+
+    #skills li::marker,
+    #Interests li::marker,
+    #Volunteer li::marker,
+    #certifications li::marker {
+      color: var(--portfolio-accent);
+    }
+
+    #Projects ul {
+      border: 1px solid rgba(148, 163, 184, 0.12);
+      border-radius: 14px;
+      background: var(--portfolio-panel);
+      padding: 1.25rem 1.5rem;
+      list-style: none;
+    }
+
+    .social-icons .social-icon {
+      width: 3.25rem;
+      height: 3.25rem;
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      background: var(--portfolio-panel);
+      transition: transform 180ms ease, background 180ms ease, box-shadow 180ms ease;
+    }
+
+    .social-icons .social-icon:hover {
+      transform: translateY(-5px);
+      background: var(--portfolio-accent);
+      color: var(--portfolio-dark) !important;
+      box-shadow: 0 12px 24px rgba(56, 189, 248, 0.22);
+    }
+
+    hr.m-0 {
+      border: 0;
+      height: 1px;
+      background: rgba(148, 163, 184, 0.12);
+      opacity: 1;
+    }
+
+    @media (max-width: 991.98px) {
+      #sideNav {
+        border-right: 0;
+        border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      }
+
+      .resume-section {
+        min-height: auto;
+        padding: 4.5rem 1.5rem !important;
+      }
+
+      #experience .d-flex,
+      #education .d-flex {
+        padding: 1rem;
+      }
+    }
+  </style>
 </head>
 
 <body id="page-top">
