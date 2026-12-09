@@ -137,11 +137,35 @@
     }
 
     #Projects ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    #Projects li {
+      margin: 0;
       border: 1px solid rgba(148, 163, 184, 0.12);
       border-radius: 14px;
       background: var(--portfolio-panel);
+      box-shadow: 0 12px 30px rgba(2, 6, 23, 0.16);
+      transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+    }
+
+    #Projects li:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 16px 34px rgba(2, 6, 23, 0.24);
+    }
+
+    #Projects li a {
+      display: block;
+      min-height: 5rem;
       padding: 1.25rem 1.5rem;
-      list-style: none;
+      font-weight: 800;
+      line-height: 1.5;
     }
 
     .social-icons .social-icon {
@@ -479,18 +503,20 @@
       <div class="resume-section-content">
         <h2 class="mb-5">Projects</h2>
         <ul class="fa-ul mb-0">
-          <a href="https://www.the4seasonsrvpark.com/">The 4 Seasons RV Park website</a>
+        
+          <li>
+            <a href="https://www.the4seasonsrvpark.com/">The 4 Seasons RV Park website</a>
           </li>
-          <!-- Not used Currently
           <li>
             <a href="https://www.daun2shay.com">My Documentation Website</a>
           </li>
-
           <li>
-            <a href="https://www.thisisaphishingwebsite.com">My Educational Website</a>
+            <a href="https://www.thisisaphishingwebsite.com">My Phishing Education Website</a>
           </li>
-          -->
-        </ul>
+        <li>
+          <a href="https://www.b10nary5.com">My Scam education website</a>
+        </li>
+          </ul>
       </div>
     </section>
   </div>
